@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "351708763415",
+    "project_id": "mental-health-companion-375cf",
+    "storage_bucket": "mental-health-companion-375cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351708763415:android:b68d3a27e4e9f2ecc2d352",
+        "android_client_info": {
+          "package_name": "com.app.mhsaathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBovpJmaBnS_um-5rl3KgUfYm_QL4tWKBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351708763415:android:41c70ceffdf74160c2d352",
+        "android_client_info": {
+          "package_name": "com.app.mysaathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBovpJmaBnS_um-5rl3KgUfYm_QL4tWKBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

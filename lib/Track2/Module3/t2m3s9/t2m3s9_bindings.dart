@@ -1,0 +1,9 @@
+import 'package:get/get.dart';
+import 'package:research_app/Track2/Module3/t2m3s9/t2m3s9_controller.dart';
+
+class T2m3s9Bindings implements Bindings{
+  @override
+  void dependencies() {
+    Get.lazyPut(() => T2m3s9Controller());
+  }
+}

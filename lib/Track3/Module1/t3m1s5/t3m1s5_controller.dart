@@ -1,0 +1,73 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:get/get.dart';
+import 'package:research_app/firebase/firebase_utils.dart';
+import 'package:youtube_player_flutter/youtube_player_flutter.dart';
+
+class T3m1s5Controller extends GetxController {
+  String? userId = FirebaseAuth.instance.currentUser?.uid;
+  final ScreenTimeService screenTimeService = ScreenTimeService();
+  late DocumentReference? activityDocRef;
+
+  late YoutubePlayerController youtubeController;
+  Duration currentPlaybackTime = Duration.zero;
+
+  @override
+  void onInit() {
+    super.onInit();
+    if (userId != null) {
+      screenTimeService
+          .logScreenEntry(userId!, "track-3", "module-1", "screen-5")
+          .then((ref) {
+        activityDocRef = ref;
+      });
+    }
+    initializeYoutubePlayer();
+  }
+
+  void _videoListener() {
+    if (youtubeController.value.isPlaying) {
+      currentPlaybackTime = youtubeController.value.position;
+      // You can add a print here to debug
+      print("Current playback: ${currentPlaybackTime.inSeconds} seconds");
+    }
+  }
+
+  void initializeYoutubePlayer() {
+    youtubeController = YoutubePlayerController(
+      initialVideoId: "6IATiVQ1u58", // Default video ID
+      flags: const YoutubePlayerFlags(autoPlay: false),
+    )..addListener(_videoListener);
+  }
+
+  void savePlaybackTime() {
+    if (userId == null) return;
+    saveVideoPlaybackTime(
+      videoTitle: '9_minute_body_scan_anxiety_skills',
+      videoId: '6IATiVQ1u58',
+      playedSeconds: currentPlaybackTime.inSeconds,
+      screenName: "Track-3 Module-1 Screen-5"
+    );
+  }
+
+
+  @override
+  void onClose() {
+    if (userId != null && activityDocRef != null) {
+      screenTimeService.logScreenExit(
+        activityDocRef:activityDocRef!,
+      );
+    }
+    youtubeController.dispose();
+    super.onClose();
+  }
+
+  // void dispose() {
+  //   super.dispose();
+  //   if (userId != null) {
+  //     screenTimeService.logScreenExit(
+  //         userId!, "track-3", "module-1", "screen-5");
+  //   }
+  //   youtubeController.dispose();
+  // }
+}

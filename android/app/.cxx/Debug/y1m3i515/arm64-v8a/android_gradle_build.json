@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/arogeek11/fvm/versions/3.29.0/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/arogeek11/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/arogeek11/AndroidStudioProjects/flutter_projects/Mental-Health/android/app/.cxx/Debug/y1m3i515/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/arogeek11/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/arogeek11/AndroidStudioProjects/flutter_projects/Mental-Health/android/app/.cxx/Debug/y1m3i515/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/arogeek11/Library/Android/sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/arogeek11/Library/Android/sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

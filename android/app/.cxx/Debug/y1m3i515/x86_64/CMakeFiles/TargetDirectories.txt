@@ -1,0 +1,2 @@
+/Users/arogeek11/AndroidStudioProjects/flutter_projects/Mental-Health/android/app/.cxx/Debug/y1m3i515/x86_64/CMakeFiles/edit_cache.dir
+/Users/arogeek11/AndroidStudioProjects/flutter_projects/Mental-Health/android/app/.cxx/Debug/y1m3i515/x86_64/CMakeFiles/rebuild_cache.dir
